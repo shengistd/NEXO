@@ -1,0 +1,163 @@
+
+.publicar-main {
+  width: 92%;
+  max-width: 760px;
+  margin: 30px auto 120px;
+}
+
+.publicar-encabezado {
+  margin-bottom: 28px;
+}
+
+.publicar-etiqueta {
+  color: #ffb900;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.publicar-encabezado h1 {
+  font-size: 29px;
+  margin: 10px 0;
+}
+
+.publicar-encabezado p {
+  color: #aaa;
+  font-size: 14px;
+}
+
+#formPublicacion {
+  background: #202020;
+  border: 1px solid #353535;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 21px;
+}
+
+.campo label {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+  width: 100%;
+  background: #292929;
+  border: 1px solid #414141;
+  border-radius: 9px;
+  padding: 14px;
+  color: white;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+  border-color: #ffb900;
+}
+
+.campo textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.campo small {
+  color: #999;
+  font-size: 11px;
+}
+
+.separador-formulario {
+  border-top: 1px solid #393939;
+  padding-top: 20px;
+  margin: 28px 0 22px;
+}
+
+.separador-formulario h2 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.separador-formulario p {
+  font-size: 13px;
+  color: #999;
+}
+
+.btn-publicar {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 10px;
+  background: #ffb900;
+  color: #111;
+  font-size: 14px;
+  font-weight: 900;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.btn-publicar:hover {
+  background: #e6a700;
+  transform: translateY(-2px);
+}
+
+.aviso-formulario {
+  color: #888;
+  text-align: center;
+  font-size: 11px;
+  margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+  .publicar-main {
+    margin-top: 22px;
+  }
+
+  #formPublicacion {
+    padding: 18px;
+  }
+
+  .publicar-encabezado h1 {
+    font-size: 25px;
+  }
+}
+
+
+/* FOTOGRAFÍA DE LA PUBLICACIÓN */
+
+#imagen {
+  cursor: pointer;
+}
+
+#vistaPreviaContenedor {
+  margin-top: 10px;
+  background: #292929;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+#vistaPreviaContenedor img {
+  display: block;
+  width: 100%;
+  max-height: 280px;
+  object-fit: contain;
+  border-radius: 9px;
+}
+
+#quitarImagen {
+  margin-top: 10px;
+  background: transparent;
+  color: #ff7777;
+  border: 1px solid #754040;
+  border-radius: 8px;
+  padding: 9px 14px;
+  cursor: pointer;
+}

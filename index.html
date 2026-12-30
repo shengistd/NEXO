@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>NEXO | Mercado local</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">N<span>E</span>XO</a>
+    <p class="ubicacion">📍 Jáchal, San Juan</p>
+  </header>
+
+  <main>
+    <section class="buscador">
+      <input type="search" id="busqueda"
+        placeholder="¿Qué estás buscando?">
+      <button id="btnBuscar">⌕</button>
+    </section>
+
+    <section class="banner">
+      <div>
+        <span>DESCUBRÍ LO QUE HAY CERCA</span>
+        <h1>ANUNCIOS</h1>
+        <p>Todo lo que buscás, más cerca.</p>
+      </div>
+    </section>
+
+    <section class="seccion categorias-section">
+      <h2>CATEGORÍAS</h2>
+      <div class="categorias" id="categorias"></div>
+    </section>
+
+    
+<section class="seccion">
+  <div class="titulo-seccion">
+    <h2>PUBLICACIONES DESTACADAS</h2>
+    <a href="explorar.html">Ver todas</a>
+  </div>
+  <div class="productos" id="productos"></div>
+</section>
+
+<section class="seccion">
+  <div class="titulo-seccion">
+    <h2>ÚLTIMAS PUBLICACIONES</h2>
+    <a href="explorar.html">Ver todas</a>
+  </div>
+  <div class="productos" id="recientes"></div>
+</section>
+
+<section class="seccion">
+  <div class="titulo-seccion">
+    <h2>SERVICIOS MÁS BUSCADOS</h2>
+    <a href="explorar.html?q=Servicios">Ver todos</a>
+  </div>
+  <div class="productos" id="servicios"></div>
+</section>
+
+
+    <section class="seccion">
+      <h2>COMERCIOS DE JÁCHAL</h2>
+      <div class="comercios">
+        <div class="comercio-vacio">
+          <span>🏪</span>
+          <p>Próximamente, comercios locales.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="menu-inferior">
+    <a href="#" class="activo">
+      <span>⌂</span>
+      <small>Inicio</small>
+    </a>
+   <a href="explorar.html">
+      <span>⌕</span>
+      <small>Explorar</small>
+    </a>
+    <button id="publicar">
+      <span>＋</span>
+      <small>Publicar</small>
+    </button>
+    <a href="favoritos.html">
+      <span>♡</span>
+      <small>Favoritos</small>
+    </a>
+   <a href="cuenta.html">
+  <span>♙</span>
+  <small>Cuenta</small>
+</a>
+  </nav>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

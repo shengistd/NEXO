@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis favoritos | NEXO</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="explora.css">
+  <link rel="stylesheet" href="favoritos.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">N<span>E</span>XO</a>
+    <p class="ubicacion">📍 Jáchal, San Juan</p>
+  </header>
+
+  <main class="favoritos-main">
+    <div class="favoritos-encabezado">
+      <span>MIS PUBLICACIONES GUARDADAS</span>
+      <h1>Mis favoritos <span>♥</span></h1>
+      <p>Encontrá fácilmente los anuncios que te interesan.</p>
+    </div>
+
+    <div id="listaFavoritos" class="lista-favoritos"></div>
+
+    <div id="favoritosVacios" class="favoritos-vacios" hidden>
+      <div>♡</div>
+      <h2>Todavía no tenés favoritos</h2>
+      <p>Guardá las publicaciones que más te interesen.</p>
+      <a href="explorar.html">EXPLORAR PUBLICACIONES</a>
+    </div>
+  </main>
+
+  <nav class="menu-inferior">
+    <a href="index.html">
+      <span>⌂</span>
+      <small>Inicio</small>
+    </a>
+    <a href="explorar.html">
+      <span>⌕</span>
+      <small>Explorar</small>
+    </a>
+    <a href="publicar.html">
+      <span>＋</span>
+      <small>Publicar</small>
+    </a>
+    <a href="favoritos.html" class="activo">
+      <span>♥</span>
+      <small>Favoritos</small>
+    </a>
+    <a href="cuenta.html">
+  <span>♙</span>
+  <small>Cuenta</small>
+</a>
+  </nav>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="favoritos.js"></script>
+</body>
+</html>

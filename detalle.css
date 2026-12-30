@@ -1,0 +1,241 @@
+
+.detalle-main {
+  max-width: 1050px;
+  margin: auto;
+  padding: 20px;
+}
+
+.volver {
+  display: inline-block;
+  color: var(--amarillo);
+  font-size: 14px;
+  margin: 15px 0 25px;
+}
+
+.detalle-contenedor {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.detalle-foto {
+  background: #e9eeee;
+  color: #222;
+  min-height: 350px;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  font-size: 100px;
+  position: relative;
+}
+
+.detalle-foto .etiqueta-destacada {
+  top: 15px;
+  left: 15px;
+}
+
+.detalle-informacion {
+  padding: 10px 0;
+}
+
+.detalle-categoria {
+  color: var(--amarillo);
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.detalle-informacion h1 {
+  font-size: 30px;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.detalle-precio {
+  font-size: 28px;
+  font-weight: 900;
+  color: var(--amarillo);
+  margin: 15px 0;
+}
+
+.detalle-ubicacion {
+  color: var(--gris);
+  font-size: 14px;
+  margin: 12px 0;
+}
+
+.detalle-descripcion {
+  background: var(--tarjeta);
+  border: 1px solid #363636;
+  padding: 18px;
+  border-radius: 13px;
+  margin: 20px 0;
+}
+
+.detalle-descripcion h2,
+.vendedor h2 {
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.detalle-descripcion p {
+  color: #d0d0d0;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.vendedor {
+  background: var(--tarjeta);
+  border: 1px solid #363636;
+  border-radius: 13px;
+  padding: 18px;
+  margin: 20px 0;
+}
+
+.vendedor-datos {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.vendedor-avatar {
+  background: var(--amarillo);
+  color: #111;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+}
+
+.vendedor-datos p {
+  font-weight: bold;
+}
+
+.vendedor-datos small {
+  display: block;
+  color: var(--gris);
+  margin-top: 4px;
+}
+
+.btn-whatsapp {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  background: #20a968;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 15px;
+  margin-top: 18px;
+  cursor: pointer;
+}
+
+.btn-whatsapp:disabled {
+  background: #555;
+  color: #ccc;
+  cursor: not-allowed;
+}
+
+.publicaciones-relacionadas {
+  margin: 55px 0 25px;
+}
+
+.publicaciones-relacionadas h2 {
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.relacionadas {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.relacionada {
+  background: var(--tarjeta);
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #333;
+  cursor: pointer;
+}
+
+.relacionada span {
+  font-size: 30px;
+}
+
+.relacionada h3 {
+  font-size: 13px;
+  margin: 10px 0;
+}
+
+.relacionada p {
+  color: var(--amarillo);
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.publicacion-no-encontrada {
+  text-align: center;
+  padding: 70px 15px;
+}
+
+@media (max-width: 767px) {
+  .detalle-contenedor {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .detalle-foto {
+    min-height: 270px;
+    font-size: 85px;
+  }
+
+  .detalle-informacion h1 {
+    font-size: 25px;
+  }
+
+  .detalle-precio {
+    font-size: 25px;
+  }
+
+  .relacionadas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.detalle-foto img {
+  width: 100%;
+  height: 100%;
+  max-height: 480px;
+  object-fit: contain;
+  display: block;
+  border-radius: inherit;
+}
+.boton-denunciar {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  margin-top: 15px;
+  border: 1px solid #704343;
+  border-radius: 10px;
+  background: #302020;
+  color: #ffaaaa;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.boton-denunciar:hover {
+  background: #482626;
+  border-color: #ff7777;
+}
+
+.boton-denunciar:disabled {
+  opacity: .6;
+  cursor: wait;
+}

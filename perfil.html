@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>Perfil | NEXO</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="perfil.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">N<span>E</span>XO</a>
+    <p class="ubicacion">📍 Jáchal, San Juan</p>
+  </header>
+
+  <main class="perfil-main">
+    <a href="explorar.html" class="perfil-volver">← Volver a explorar</a>
+
+<section id="perfilEncabezado" class="perfil-encabezado">
+  <p>Cargando perfil...</p>
+</section>
+
+<section id="perfilReputacion" class="perfil-reputacion">
+  <div class="perfil-seccion-titulo">
+    <div>
+      <span class="perfil-etiqueta">CONFIANZA DE LA COMUNIDAD</span>
+      <h2>Reputación</h2>
+    </div>
+  </div>
+
+  <div id="perfilReputacionResumen" class="perfil-reputacion-resumen">
+    Cargando calificaciones...
+  </div>
+
+  <div id="perfilResenaFormulario" class="perfil-resena-formulario"></div>
+  <div id="perfilResenasListado" class="perfil-resenas-listado"></div>
+</section>
+
+<section class="perfil-publicaciones">
+  <div class="perfil-seccion-titulo perfil-titulo">
+    <div>
+      <span class="perfil-etiqueta">CATÁLOGO DEL VENDEDOR</span>
+      <h2>Sus publicaciones</h2>
+    </div>
+    <span id="cantidadPerfil">0 publicaciones</span>
+  </div>
+
+  <div id="listaPerfil" class="perfil-grilla"></div>
+
+  <p id="perfilVacio" class="perfil-vacio" hidden>
+    Este vendedor todavía no tiene publicaciones activas.
+  </p>
+</section>
+
+  </main>
+
+  <nav class="menu-inferior">
+    <a href="index.html">
+      <span>⌂</span>
+      <small>Inicio</small>
+    </a>
+    <a href="explorar.html">
+      <span>⌕</span>
+      <small>Explorar</small>
+    </a>
+    <button id="publicar">
+      <span>＋</span>
+      <small>Publicar</small>
+    </button>
+    <a href="favoritos.html">
+      <span>♡</span>
+      <small>Favoritos</small>
+    </a>
+    <a href="cuenta.html">
+      <span>♙</span>
+      <small>Cuenta</small>
+    </a>
+  </nav>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="perfil.js"></script>
+</body>
+</html>

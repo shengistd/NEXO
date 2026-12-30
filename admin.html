@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>Administración | NEXO</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+  <header class="admin-header">
+    <a href="index.html" class="admin-logo">N<span>E</span>XO</a>
+    <div>
+      <span class="admin-etiqueta">PANEL DE CONTROL</span>
+      <button id="cerrarSesionAdmin">Cerrar sesión</button>
+    </div>
+  </header>
+
+  <main class="admin-main">
+
+    <section id="cargandoAdmin" class="estado-panel">
+      <h2>Verificando permisos...</h2>
+      <p>Estamos comprobando tu cuenta.</p>
+    </section>
+
+    <section id="accesoDenegado" class="estado-panel" hidden>
+      <h2>Acceso restringido</h2>
+      <p>Tu cuenta no tiene permisos para ingresar al panel administrativo.</p>
+      <a href="index.html">Volver a NEXO</a>
+    </section>
+
+    <section id="panelAdmin" hidden>
+
+      <div class="bienvenida-admin">
+        <div>
+          <span>ADMINISTRACIÓN NEXO</span>
+          <h1>Panel de control</h1>
+          <p>Gestioná publicaciones, usuarios y actividad de la plataforma.</p>
+        </div>
+        <div class="admin-indicador">● Sistema conectado</div>
+      </div>
+
+      <section class="estadisticas">
+        <article class="estadistica">
+          <span>PUBLICACIONES</span>
+          <strong id="totalPublicaciones">0</strong>
+          <small>Total registrado</small>
+        </article>
+
+        <article class="estadistica pendiente">
+          <span>PENDIENTES</span>
+          <strong id="totalPendientes">0</strong>
+          <small>Esperando revisión</small>
+        </article>
+
+        <article class="estadistica">
+          <span>USUARIOS</span>
+          <strong id="totalUsuarios">0</strong>
+          <small>Cuentas registradas</small>
+        </article>
+
+        <article class="estadistica aprobados">
+          <span>CUENTAS APTAS</span>
+          <strong id="totalAprobados">0</strong>
+          <small>Con permiso para publicar</small>
+        </article>
+      </section>
+
+     
+<nav class="admin-pestanas">
+  <button class="pestana activa" data-seccion="pendientes">
+    Pendientes
+  </button>
+  <button class="pestana" data-seccion="publicaciones">
+    Publicaciones
+  </button>
+  <button class="pestana" data-seccion="usuarios">
+    Usuarios
+  </button>
+  <button class="pestana" data-seccion="denuncias">
+    Denuncias
+  </button>
+  <button class="pestana" data-seccion="resenas">
+    Reseñas
+  </button>
+</nav>
+
+
+      <section class="admin-seccion" id="seccionPendientes">
+        <div class="seccion-titulo">
+          <div>
+            <h2>Publicaciones pendientes</h2>
+            <p>Revisá los anuncios antes de habilitarlos.</p>
+          </div>
+          <button class="actualizar" data-actualizar>Actualizar</button>
+        </div>
+        <div id="listaPendientes" class="lista-admin"></div>
+      </section>
+
+      <section class="admin-seccion" id="seccionPublicaciones" hidden>
+        <div class="seccion-titulo">
+          <div>
+            <h2>Todas las publicaciones</h2>
+            <p>Administrá los anuncios activos y rechazados.</p>
+          </div>
+          <button class="actualizar" data-actualizar>Actualizar</button>
+        </div>
+        <input
+          type="search"
+          id="buscarPublicacion"
+          class="buscador-admin"
+          placeholder="Buscar por nombre o categoría..."
+        >
+        <div id="listaPublicacionesAdmin" class="lista-admin"></div>
+      </section>
+
+      <section class="admin-seccion" id="seccionUsuarios" hidden>
+        <div class="seccion-titulo">
+          <div>
+            <h2>Usuarios registrados</h2>
+            <p>Controlá quiénes pueden publicar en NEXO.</p>
+          </div>
+          <button class="actualizar" data-actualizar>Actualizar</button>
+        </div>
+        <input
+          type="search"
+          id="buscarUsuario"
+          class="buscador-admin"
+          placeholder="Buscar por nombre o teléfono..."
+        >
+        <div id="listaUsuarios" class="lista-admin"></div>
+      </section>
+  <!-- ================================= -->
+<!-- SECCIÓN DE DENUNCIAS -->
+<!-- ================================= -->
+
+<section class="admin-seccion" id="seccionDenuncias" hidden>
+
+  <div class="seccion-titulo">
+    <div>
+      <h2>Denuncias recibidas</h2>
+      <p>Revisá y gestioná los reportes de la comunidad.</p>
+    </div>
+
+    <button class="actualizar" data-actualizar>
+      Actualizar
+    </button>
+  </div>
+
+  <div id="listaDenuncias" class="lista-admin"></div>
+
+</section>
+      
+<section class="admin-seccion" id="seccionResenas" hidden>
+  <div class="seccion-titulo">
+    <div>
+      <h2>Reseñas de la comunidad</h2>
+      <p>Revisá y moderá las opiniones sobre vendedores.</p>
+    </div>
+    <button class="actualizar" data-actualizar>
+      Actualizar
+    </button>
+  </div>
+
+  <div id="listaResenas" class="lista-admin"></div>
+</section>
+
+      <p id="mensajeAdmin" class="mensaje-admin" role="status"></p>
+
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="admin.js"></script>
+
+</body>
+</html>

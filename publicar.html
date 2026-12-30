@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>Publicar | NEXO</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="publicar.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">N<span>E</span>XO</a>
+    <p class="ubicacion">📍 Jáchal, San Juan</p>
+  </header>
+
+  <main class="publicar-main">
+
+    <div class="publicar-encabezado">
+      <span class="publicar-etiqueta">NEXO COMUNIDAD</span>
+      <h1>Crear publicación</h1>
+      <p>Mostrá lo que ofrecés a toda la comunidad.</p>
+    </div>
+
+    <form id="formPublicacion">
+
+      <div class="campo" id="campoNombre">
+        <label for="nombre">¿Qué querés publicar?</label>
+        <input type="text" id="nombre"
+          placeholder="Ej: Bicicleta rodado 29" maxlength="65" required>
+      </div>
+
+      <div class="campo">
+        <label for="categoria">Categoría</label>
+        <select id="categoria" required>
+          <option value="">Seleccioná una categoría</option>
+          <option>Compra y venta</option>
+          <option>Servicios</option>
+          <option>Gastronomía</option>
+          <option>Empleos</option>
+          <option>Ofertas</option>
+          <option>Eventos</option>
+          <option>Comunidad</option>
+          <option>Comercios</option>
+          <option>Viajes compartidos</option>
+        </select>
+      </div>
+
+<!-- CAMPOS EXCLUSIVOS PARA VIAJES COMPARTIDOS -->
+<div id="camposViaje" hidden>
+
+  <div class="separador-formulario">
+    <h2>Información del viaje</h2>
+    <p>Completá los datos del recorrido y las condiciones.</p>
+  </div>
+
+  <div class="campo">
+    <label for="origen">Ciudad o localidad de origen</label>
+    <input type="text" id="origen"
+      placeholder="Ej: Jáchal">
+  </div>
+
+  <div class="campo">
+    <label for="destino">Ciudad o localidad de destino</label>
+    <input type="text" id="destino"
+      placeholder="Ej: San Juan Capital">
+  </div>
+
+  <div class="campo">
+    <label for="fechaViaje">Fecha de salida</label>
+    <input type="date" id="fechaViaje">
+  </div>
+
+  <div class="campo">
+    <label for="horaViaje">Hora de salida</label>
+    <input type="time" id="horaViaje">
+  </div>
+
+  <div class="campo">
+    <label for="asientosDisponibles">Asientos disponibles</label>
+    <input type="number" id="asientosDisponibles"
+      min="1" max="20" placeholder="Ej: 3">
+  </div>
+
+  <div class="campo">
+    <label for="modalidadPago">¿Cómo se cubrirá el viaje?</label>
+    <select id="modalidadPago">
+      <option value="">Seleccioná una modalidad</option>
+      <option value="Compartir gastos">Compartir gastos</option>
+      <option value="Precio establecido">Precio establecido</option>
+    </select>
+  </div>
+
+  <div class="campo" id="campoPrecioViaje" hidden>
+    <label for="precioPorPersona">Aporte por persona ($)</label>
+    <input type="number" id="precioPorPersona"
+      min="0" step="100" placeholder="Ej: 8000">
+  </div>
+
+  <div class="campo">
+    <label for="equipaje">Equipaje permitido</label>
+    <select id="equipaje">
+      <option value="">Seleccioná una opción</option>
+      <option value="Mochila">Mochila</option>
+      <option value="Bolso pequeño">Bolso pequeño</option>
+      <option value="Valija">Valija</option>
+      <option value="A coordinar">A coordinar</option>
+    </select>
+  </div>
+
+</div>
+
+      <div class="campo" id="campoPrecioGeneral">
+  <label for="precio">Precio en pesos</label>
+        <input type="number" id="precio"
+          placeholder="Ej: 25000" min="0" value="0">
+        <small>Si no tiene precio, dejá 0 para que diga consultar.</small>
+      </div>
+
+      <div class="campo" id="campoUbicacionGeneral">
+  <label for="ubicacion">Ubicación</label>
+        <input type="text" id="ubicacion"
+          placeholder="Ej: Jáchal, San Juan" required>
+      </div>
+
+      <div class="campo" id="campoDetalleGeneral">
+  <label for="detalle">Información breve</label>
+        <input type="text" id="detalle"
+          placeholder="Ej: Usado · Buen estado" maxlength="90" required>
+      </div>
+
+      <div class="campo">
+        <label for="descripcion">Descripción</label>
+        <textarea id="descripcion" rows="5"
+          placeholder="Contá más detalles sobre tu publicación..."
+          maxlength="700" required></textarea>
+      </div>
+      <div class="campo">
+     <label for="imagen">Fotografía del anuncio</label>
+
+      <input
+    type="file"
+    id="imagen"
+      accept="image/jpeg,image/png,image/webp"
+    >
+
+  <small>Formatos JPG, PNG o WEBP. Máximo 1 fotografía.</small>
+
+  <div id="vistaPreviaContenedor" hidden>
+    <img id="vistaPrevia" alt="Vista previa de la publicación">
+    <button type="button" id="quitarImagen">Quitar fotografía</button>
+  </div>
+</div>
+
+      <div class="separador-formulario">
+        <h2>Datos de contacto</h2>
+        <p>Así podrán comunicarse con vos.</p>
+      </div>
+
+      <div class="campo">
+        <label for="vendedor">Nombre o comercio</label>
+        <input type="text" id="vendedor"
+          placeholder="Tu nombre o negocio" required>
+      </div>
+
+      <div class="campo">
+        <label for="telefono">WhatsApp</label>
+        <input type="tel" id="telefono"
+          placeholder="Ej: 2645123456" required>
+        <small>Ingresá el número con código de área, sin espacios ni símbolos.</small>
+      </div>
+
+      <button type="submit" class="btn-publicar">
+        PUBLICAR ANUNCIO
+      </button>
+
+      <p class="aviso-formulario">
+        Tu anuncio se guardará en la plataforma NEXO y estará disponible para la comunidad.
+      </p>
+
+    </form>
+
+  </main>
+
+  <nav class="menu-inferior">
+    <a href="index.html">
+      <span>⌂</span>
+      <small>Inicio</small>
+    </a>
+    <a href="explorar.html">
+      <span>⌕</span>
+      <small>Explorar</small>
+    </a>
+    <a href="publicar.html" class="activo">
+      <span>＋</span>
+      <small>Publicar</small>
+    </a>
+    <a href="favoritos.html">
+      <span>♡</span>
+      <small>Favoritos</small>
+    </a>
+   <a href="cuenta.html">
+  <span>♙</span>
+  <small>Cuenta</small>
+</a>
+  </nav>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+
+  <script src="publicar.js"></script>
+</body>
+</html>

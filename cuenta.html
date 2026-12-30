@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi cuenta | NEXO</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="cuenta.css">
+</head>
+<body>
+
+    <main class="cuenta-contenedor">
+        <a href="index.html" class="volver-inicio">← Volver a NEXO</a>
+
+        <div class="cuenta-logo">
+            <h1>NEXO<span>.</span></h1>
+            <p>Tu comunidad, más cerca.</p>
+        </div>
+
+        <section class="cuenta-panel">
+            <div class="cuenta-pestanas">
+                <button id="pestanaLogin" class="pestana activa" type="button">
+                    Iniciar sesión
+                </button>
+                <button id="pestanaRegistro" class="pestana" type="button">
+                    Registrarme
+                </button>
+            </div>
+
+            <div id="formLogin">
+                <h2>¡Bienvenido!</h2>
+                <p>Ingresá a tu cuenta de NEXO.</p>
+
+                <form id="loginFormulario">
+                    <label for="loginEmail">Correo electrónico</label>
+                    <input type="email" id="loginEmail" required
+                        placeholder="tucorreo@ejemplo.com">
+
+                    <label for="loginPassword">Contraseña</label>
+                    <input type="password" id="loginPassword" required
+                        placeholder="Tu contraseña">
+
+                    <button type="submit" class="boton-cuenta">
+                        Iniciar sesión
+                    </button>
+                </form>
+            </div>
+
+            <div id="formRegistro" hidden>
+                <h2>Crear cuenta</h2>
+                <p>Unite a la comunidad de NEXO.</p>
+
+                <form id="registroFormulario">
+                    <label for="registroNombre">Nombre completo</label>
+                    <input type="text" id="registroNombre" required
+                        maxlength="80" placeholder="Tu nombre">
+
+                    <label for="registroEmail">Correo electrónico</label>
+                    <input type="email" id="registroEmail" required
+                        placeholder="tucorreo@ejemplo.com">
+
+                    <label for="registroTelefono">Teléfono</label>
+                    <input type="tel" id="registroTelefono"
+                        placeholder="Tu número de teléfono">
+
+                    <label for="registroPassword">Contraseña</label>
+                    <input type="password" id="registroPassword" required
+                        minlength="8" placeholder="Mínimo 8 caracteres">
+
+                    <button type="submit" class="boton-cuenta">
+                        Crear mi cuenta
+                    </button>
+                </form>
+            </div>
+
+            <div id="mensajeCuenta" class="mensaje-cuenta" role="status"></div>
+
+            <div id="panelUsuario" hidden>
+                <h2>Mi cuenta</h2>
+                <p id="usuarioEmail"></p>
+                <p id="usuarioNombre"></p>
+                <a href="#" id="verMiPerfil" class="boton-ver-perfil">
+    <span>♙</span> Ver mi perfil público
+</a>
+
+<div id="estadoCuenta" class="estado-cuenta"></div>
+<!-- MIS PUBLICACIONES -->
+<section class="mis-publicaciones">
+
+    <div class="mis-publicaciones-titulo">
+        <h3>Mis publicaciones</h3>
+        <p id="misPublicacionesResumen">Cargando tus anuncios...</p>
+    </div>
+
+    <div id="misPublicacionesLista">
+        <p>Cargando publicaciones...</p>
+    </div>
+
+</section>
+<section class="editar-perfil" id="editarPerfil">
+    <h3>Personalizá tu perfil</h3>
+    <p>Estos datos podrán verlos las personas que visiten tu perfil público.</p>
+
+    <div class="foto-perfil-editor">
+        <div class="foto-perfil-preview">
+            <img id="vistaFotoPerfil" src="" alt="Foto de perfil" hidden>
+            <span id="inicialFotoPerfil">♙</span>
+        </div>
+
+        <div>
+            <label for="archivoFotoPerfil">Foto de perfil</label>
+            <input type="file" id="archivoFotoPerfil" accept="image/*">
+            <small>Elegí una imagen desde tu dispositivo.</small>
+        </div>
+    </div>
+
+    <form id="formEditarPerfil">
+        <label for="editarNombre">Nombre o nombre del comercio</label>
+        <input type="text" id="editarNombre" maxlength="80" required>
+
+        <label for="editarTelefono">Teléfono</label>
+        <input type="tel" id="editarTelefono" maxlength="30">
+
+        <label for="editarUbicacion">Ubicación</label>
+        <input type="text" id="editarUbicacion" maxlength="100" required>
+
+        <button type="submit" id="guardarPerfil" class="boton-cuenta">
+            Guardar cambios
+        </button>
+    </form>
+    
+</section>
+
+<button id="cerrarSesion" class="boton-cuenta boton-secundario"
+    type="button">
+    Cerrar sesión
+</button>
+
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+    <script src="cuenta.js"></script>
+
+</body>
+</html>

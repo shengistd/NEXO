@@ -1,0 +1,314 @@
+
+.explorar-main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px 20px 35px;
+}
+
+.explorar-encabezado {
+  margin: 25px 0;
+}
+
+.explorar-encabezado h1 {
+  font-size: 30px;
+  font-weight: 900;
+  margin-bottom: 8px;
+}
+
+.explorar-encabezado p {
+  color: var(--gris);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.explorar-buscador {
+  margin: 20px 0 25px;
+}
+
+.filtros {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.filtros label {
+  display: block;
+  color: var(--gris);
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.filtros select {
+  width: 100%;
+  padding: 13px 10px;
+  border-radius: 10px;
+  border: 1px solid #393939;
+  background: var(--tarjeta);
+  color: white;
+  outline: none;
+  font-size: 13px;
+}
+
+.filtros select:focus {
+  border-color: var(--amarillo);
+}
+
+.resultados-titulo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.resultados-titulo h2 {
+  font-size: 20px;
+}
+
+.resultados-titulo span {
+  color: var(--gris);
+  font-size: 12px;
+}
+
+.grilla-publicaciones {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.publicacion-card {
+  background: var(--tarjeta);
+  border: 1px solid #353535;
+  border-radius: 13px;
+  overflow: hidden;
+  min-width: 0;
+  cursor: pointer;
+  transition: transform .2s, border-color .2s;
+}
+
+.publicacion-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--amarillo);
+}
+
+.publicacion-foto {
+  height: 145px;
+  background: #e9eeee;
+  color: #222;
+  display: grid;
+  place-items: center;
+  font-size: 43px;
+  position: relative;
+}
+
+.etiqueta-destacada {
+  position: absolute;
+  top: 9px;
+  left: 9px;
+  background: var(--amarillo);
+  color: #111;
+  padding: 5px 8px;
+  border-radius: 5px;
+  font-size: 9px;
+  font-weight: 900;
+}
+
+.publicacion-info {
+  padding: 12px;
+}
+
+.publicacion-categoria {
+  color: var(--amarillo);
+  font-size: 10px;
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-bottom: 7px;
+}
+
+.publicacion-info h3 {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.publicacion-precio {
+  font-size: 17px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.publicacion-detalle {
+  color: var(--gris);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.sin-resultados {
+  text-align: center;
+  padding: 65px 15px;
+  color: var(--gris);
+}
+
+.sin-resultados span {
+  font-size: 45px;
+}
+
+.sin-resultados h3 {
+  color: white;
+  margin: 15px 0 8px;
+}
+
+.sin-resultados p {
+  font-size: 13px;
+}
+
+@media (min-width: 768px) {
+  .explorar-main {
+    padding-top: 35px;
+  }
+
+  .explorar-encabezado h1 {
+    font-size: 38px;
+  }
+
+  .explorar-buscador {
+    max-width: 750px;
+    margin-left: 0;
+  }
+
+  .filtros {
+    max-width: 600px;
+  }
+
+  .grilla-publicaciones {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .publicacion-foto {
+    height: 190px;
+  }
+
+  .publicacion-info {
+    padding: 15px;
+  }
+}
+
+@media (min-width: 1100px) {
+  .grilla-publicaciones {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 360px) {
+  .grilla-publicaciones {
+    gap: 8px;
+  }
+
+  .publicacion-foto {
+    height: 115px;
+  }
+
+  .publicacion-info {
+    padding: 9px;
+  }
+}
+.publicacion-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.publicacion-card {
+  position: relative;
+}
+
+.boton-favorito {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 5;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: #202020e8;
+  color: #ff5555;
+  font-size: 21px;
+  cursor: pointer;
+}
+
+.detalle-acciones {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 15px 0;
+}
+
+.boton-favorito-detalle {
+  border: 1px solid #555;
+  background: #292929;
+  color: white;
+  padding: 11px 15px;
+  border-radius: 9px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.boton-favorito-detalle.guardado {
+  color: #ff5555;
+  border-color: #ff5555;
+}
+
+.boton-favorito {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 5;
+  width: 36px;
+  height: 36px;
+  border: none;
+  border-radius: 50%;
+  background: #202020e8;
+  color: #ff5555;
+  font-size: 21px;
+  cursor: pointer;
+}
+
+.boton-favorito:disabled,
+.boton-favorito-detalle:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+/* TARJETAS DE VIAJES COMPARTIDOS */
+
+.datos-viaje-card {
+  margin-top: 12px;
+  padding: 11px;
+  background: #202020;
+  border: 1px solid #393939;
+  border-radius: 9px;
+}
+
+.datos-viaje-card p {
+  color: #d5d5d5;
+  font-size: 11px;
+  line-height: 1.5;
+  margin-bottom: 7px;
+}
+
+.datos-viaje-card p:last-child {
+  margin-bottom: 0;
+}
+
+.publicacion-card:has(.datos-viaje-card) {
+  border-color: #51431d;
+}
+
+.publicacion-card:has(.datos-viaje-card) .publicacion-precio {
+  color: #ffb900;
+  font-size: 15px;
+}

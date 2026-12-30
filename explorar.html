@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <title>Explorar | NEXO</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="explora.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">N<span>E</span>XO</a>
+    <p class="ubicacion">📍 Jáchal, San Juan</p>
+  </header>
+
+  <main class="explorar-main">
+
+    <div class="explorar-encabezado">
+      <h1>Explorá NEXO</h1>
+      <p>Encontrá productos, servicios y oportunidades cerca tuyo.</p>
+    </div>
+
+    <section class="buscador explorar-buscador">
+      <input type="search" id="busqueda"
+        placeholder="¿Qué estás buscando?">
+      <button id="btnBuscar">⌕</button>
+    </section>
+
+    <section class="filtros">
+      <div class="filtro-categoria">
+        <label for="categoriaFiltro">Categoría</label>
+        <select id="categoriaFiltro">
+          <option value="Todas">Todas las categorías</option>
+        </select>
+      </div>
+
+      <div class="filtro-orden">
+        <label for="ordenFiltro">Ordenar por</label>
+        <select id="ordenFiltro">
+          <option value="recientes">Más recientes</option>
+          <option value="menor">Menor precio</option>
+          <option value="mayor">Mayor precio</option>
+        </select>
+      </div>
+    </section>
+
+    <div class="resultados-titulo">
+      <h2>Publicaciones</h2>
+      <span id="cantidadResultados">0 resultados</span>
+    </div>
+
+    <section class="grilla-publicaciones" id="listaPublicaciones"></section>
+
+    <div class="sin-resultados" id="sinResultados" hidden>
+      <span>🔎</span>
+      <h3>No encontramos publicaciones</h3>
+      <p>Probá con otra búsqueda o categoría.</p>
+    </div>
+
+  </main>
+
+  <nav class="menu-inferior">
+    <a href="index.html">
+      <span>⌂</span>
+      <small>Inicio</small>
+    </a>
+    <a href="explorar.html" class="activo">
+      <span>⌕</span>
+      <small>Explorar</small>
+    </a>
+    <button id="publicar">
+      <span>＋</span>
+      <small>Publicar</small>
+    </button>
+    <a href="favoritos.html">
+      <span>♡</span>
+      <small>Favoritos</small>
+    </a>
+   <a href="cuenta.html">
+  <span>♙</span>
+  <small>Cuenta</small>
+</a>
+  </nav>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="favoritos-comun.js"></script>
+<script src="explorar.js"></script>
+</body>
+</html>

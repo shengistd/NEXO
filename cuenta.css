@@ -1,0 +1,436 @@
+
+.cuenta-contenedor {
+    width: 100%;
+    max-width: 480px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 25px 20px;
+    color: #fff;
+}
+
+.volver-inicio {
+    color: #ffb900;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.cuenta-logo {
+    text-align: center;
+    margin: 45px 0 30px;
+}
+
+.cuenta-logo h1 {
+    font-size: 42px;
+    margin: 0;
+    font-weight: 900;
+}
+
+.cuenta-logo h1 span {
+    color: #ffb900;
+}
+
+.cuenta-logo p {
+    color: #aaa;
+    margin-top: 5px;
+}
+
+.cuenta-panel {
+    background: #202020;
+    border: 1px solid #333;
+    border-radius: 18px;
+    padding: 22px;
+}
+
+.cuenta-pestanas {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.pestana {
+    flex: 1;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 5px;
+    background: #303030;
+    color: #aaa;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.pestana.activa {
+    background: #ffb900;
+    color: #111;
+}
+
+.cuenta-panel h2 {
+    font-size: 23px;
+    margin: 0 0 8px;
+}
+
+.cuenta-panel p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+.cuenta-panel form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.cuenta-panel label {
+    color: #ddd;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 7px;
+}
+
+.cuenta-panel input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    border-radius: 9px;
+    border: 1px solid #444;
+    background: #111;
+    color: #fff;
+    outline: none;
+}
+
+.cuenta-panel input:focus {
+    border-color: #ffb900;
+}
+
+.boton-cuenta {
+    width: 100%;
+    border: none;
+    border-radius: 9px;
+    padding: 14px;
+    margin-top: 15px;
+    background: #ffb900;
+    color: #111;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.boton-cuenta:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+.boton-secundario {
+    background: #333;
+    color: white;
+}
+
+.mensaje-cuenta {
+    margin-top: 18px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.mensaje-cuenta.error {
+    color: #ff7777;
+}
+
+.mensaje-cuenta.exito {
+    color: #70d69a;
+}
+
+.estado-cuenta {
+    margin-top: 15px;
+    padding: 13px;
+    border-radius: 9px;
+    background: #303030;
+    color: #ffb900;
+    font-size: 14px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 380px) {
+    .cuenta-contenedor {
+        padding: 18px 14px;
+    }
+
+    .cuenta-panel {
+        padding: 17px;
+    }
+}
+
+/* ======================================
+   EDITAR PERFIL NEXO
+====================================== */
+
+.editar-perfil {
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid #3a3a3a;
+}
+
+.editar-perfil h3 {
+    color: #fff;
+    margin: 0 0 8px;
+    font-size: 19px;
+}
+
+.editar-perfil > p {
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+
+.foto-perfil-editor {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-bottom: 22px;
+    padding: 15px;
+    background: #292929;
+    border-radius: 12px;
+}
+
+.foto-perfil-preview {
+    width: 85px;
+    height: 85px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    border-radius: 50%;
+    background: #111;
+    color: #ffb900;
+    font-size: 36px;
+    font-weight: 900;
+}
+
+.foto-perfil-preview img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.foto-perfil-editor label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.foto-perfil-editor input {
+    font-size: 12px;
+    padding: 8px;
+}
+
+.foto-perfil-editor small {
+    display: block;
+    margin-top: 7px;
+    color: #aaa;
+    font-size: 11px;
+}
+
+#formEditarPerfil {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#formEditarPerfil label {
+    margin-top: 8px;
+    color: #ddd;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+#formEditarPerfil input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    border-radius: 9px;
+    border: 1px solid #444;
+    background: #111;
+    color: #fff;
+    outline: none;
+}
+
+#formEditarPerfil input:focus {
+    border-color: #ffb900;
+}
+
+#guardarPerfil:disabled {
+    opacity: .6;
+    cursor: wait;
+}
+
+@media (max-width: 380px) {
+    .foto-perfil-editor {
+        gap: 12px;
+        padding: 10px;
+    }
+
+    .foto-perfil-preview {
+        width: 68px;
+        height: 68px;
+    }
+}
+/* ======================================
+   MIS PUBLICACIONES
+====================================== */
+
+.mis-publicaciones {
+    margin-top: 30px;
+    padding-top: 24px;
+    border-top: 1px solid #3a3a3a;
+}
+
+.mis-publicaciones-titulo h3 {
+    color: #fff;
+    font-size: 20px;
+    margin: 0 0 5px;
+}
+
+.mis-publicaciones-titulo p {
+    margin-bottom: 18px;
+}
+
+#misPublicacionesLista {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.mi-publicacion {
+    display: flex;
+    gap: 13px;
+    padding: 12px;
+    border-radius: 12px;
+    background: #292929;
+    border: 1px solid #3a3a3a;
+}
+
+.mi-publicacion-imagen {
+    width: 95px;
+    min-width: 95px;
+    height: 105px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    border-radius: 9px;
+    background: #202020;
+    font-size: 30px;
+}
+
+.mi-publicacion-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mi-publicacion-contenido {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.mi-publicacion-contenido h4 {
+    margin: 0;
+    color: #fff;
+    font-size: 15px;
+    overflow-wrap: anywhere;
+}
+
+.mi-publicacion-contenido p,
+.mi-publicacion-contenido small {
+    margin: 0;
+    color: #aaa;
+    font-size: 12px;
+}
+
+.mi-publicacion-contenido strong {
+    color: #ffb900;
+    font-size: 15px;
+}
+
+.mi-publicacion-estado {
+    display: inline-block;
+    padding: 5px 8px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: bold;
+    background: #444;
+    color: #fff;
+}
+
+.mi-publicacion-estado.activa {
+    color: #70d69a;
+    background: #183a29;
+}
+
+.mi-publicacion-estado.pendiente {
+    color: #ffcf55;
+    background: #443719;
+}
+
+.mi-publicacion-estado.rechazada {
+    color: #ff8585;
+    background: #442222;
+}
+
+.mi-publicacion-ver {
+    margin-top: 4px;
+    color: #ffb900;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.mis-publicaciones-vacio {
+    padding: 25px 15px;
+    text-align: center;
+    background: #292929;
+    border-radius: 12px;
+}
+
+.mis-publicaciones-vacio span {
+    font-size: 32px;
+}
+
+.mis-publicaciones-vacio a {
+    color: #ffb900;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+@media (max-width: 380px) {
+    .mi-publicacion-imagen {
+        width: 75px;
+        min-width: 75px;
+        height: 90px;
+    }
+}
+
+/* ACCESO AL PERFIL PUBLICO */
+
+.boton-ver-perfil {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    margin: 18px 0;
+    border: 1px solid #ffb900;
+    border-radius: 10px;
+    color: #ffb900;
+    text-decoration: none;
+    font-weight: 800;
+    transition: .2s;
+}
+
+.boton-ver-perfil:hover {
+    background: #ffb900;
+    color: #111;
+}
